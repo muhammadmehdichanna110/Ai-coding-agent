@@ -24,7 +24,7 @@ GROQ_API_KEY = "your_groq_api_key"
 ## Deploy on Streamlit Community Cloud
 
 1. Push `app.py`, `requirements.txt`, and this README to a GitHub repository.
-2. Create an app at https://share.streamlit.io/ and select the repository and `app.py`.
+2. Create an app at https://ai-coding-agent-8sctp6lrpn4qdcukhstjdj.streamlit.app/ and select the repository and `app.py`.
 3. In the app's **Advanced settings → Secrets**, add:
 
 ```toml
